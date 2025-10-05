@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: lector-batch
+  batch:
+    job:
+      enabled: true
+    initialize-schema: always
+
+lector:
+  mensaje: "configuracion cargada desde configserver para lector-batch"

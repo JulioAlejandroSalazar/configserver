@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: bff-web
+
+bff:
+  type: "web"
+  mensaje: "configuracion para BFF Web desde Config Server"

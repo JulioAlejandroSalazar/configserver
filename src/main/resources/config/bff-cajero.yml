@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: bff-cajero
+
+bff:
+  type: "cajero"
+  mensaje: "configuracion para BFF Cajero Automático desde Config Server"

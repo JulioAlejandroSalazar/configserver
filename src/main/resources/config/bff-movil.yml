@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: bff-movil
+
+bff:
+  type: "movil"
+  mensaje: "configuracion para BFF Movil desde Config Server"
